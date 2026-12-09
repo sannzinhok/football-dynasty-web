@@ -1,2 +1,0 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./web-BMXbHo2e.js","./index-Dht23giM.js","./rolldown-runtime-BLXQ4ufn.js","./index-DPG-ECWH.css"])))=>i.map(i=>d[i]);
-import{Ii as e,ia as t}from"./index-Dht23giM.js";var n=t(`Share`,{web:()=>e(()=>import(`./web-BMXbHo2e.js`).then(e=>new e.ShareWeb),__vite__mapDeps([0,1,2,3]),import.meta.url)});export{n as Share};
